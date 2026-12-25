@@ -13,7 +13,8 @@ Or copy `skills/synter/` (and any skills you want) into your project's `.agents/
 Prefer always-on MCP? `amp mcp add synter https://mcp.synterai.com`
 Need it in orbs or Amp web too? `amp mcp remote --personal add Synter https://mcp.synterai.com --auth oauth`
 
-Hosted server: 43 ad platforms. Reads are free; $0.25 per verified write, 0% of ad spend.
+Hosted server: 30+ ad platforms. Free diagnostic preview reads (`10/day`, `30/week`), Solo `$20/mo` (includes `$100/mo` paced usage at `$12/day`, `$35/week`), or Seatless API/MCP/SDK Credit Packs (`$25-$5,000`, up to `2.3x`, unlimited seats). 0% of ad spend.
+Toolchain Workflow Loop bootstrapper: `npx -y @synterai/mcp-server@latest init --yes`
 Local npm package: see https://github.com/Synter-Media-AI/mcp-server
 
 ## Skills (144)
